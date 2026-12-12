@@ -1,0 +1,66 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Цвета и фон -->
+    <LinearGradientBrush x:Key="BlueGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#BCE4F5" Offset="0"/>
+        <GradientStop Color="#87CDEB" Offset="1"/>
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="MainBackground" Color="#F4F5FA"/>
+    <SolidColorBrush x:Key="BorderColor" Color="#D9DCEF"/>
+    <SolidColorBrush x:Key="TextColor" Color="#020017"/>
+
+    <!-- Кнопки -->
+    <Style TargetType="Button">
+        <Setter Property="Background" Value="{StaticResource BlueGradient}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="Padding" Value="5"/>
+        <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+
+    <!-- Поля ввода -->
+    <Style TargetType="TextBox">
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="Padding" Value="5"/>
+        <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="Background" Value="White"/>
+        <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+        <Setter Property="FontSize" Value="14"/>
+    </Style>
+
+    <!-- Текст -->
+    <Style TargetType="TextBlock">
+        <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+        <Setter Property="FontSize" Value="14"/>
+    </Style>
+
+    <!-- Группы -->
+    <Style TargetType="GroupBox">
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="Padding" Value="5"/>
+        <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="Foreground" Value="#000AC7"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+    </Style>
+
+    <!-- Выпадающий список -->
+    <Style TargetType="ComboBox">
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="Padding" Value="5"/>
+        <Setter Property="Background" Value="White"/>
+        <Setter Property="BorderBrush" Value="{StaticResource BorderColor}"/>
+        <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+    </Style>
+
+    <!-- Флажки -->
+    <Style TargetType="CheckBox">
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="Foreground" Value="{StaticResource TextColor}"/>
+        <Setter Property="FontSize" Value="13"/>
+    </Style>
+
+</ResourceDictionary>
